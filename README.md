@@ -88,7 +88,7 @@ FinanceManager
 1. Склонировать репозиторий:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Dan12345123452/FinanceManager.git
 ```
 
 2. Открыть проект FinanceManager в IntelliJ IDEA.
