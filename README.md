@@ -223,3 +223,12 @@ mvn clean test
 Учебный проект Java — FinanceManager.
 
 Разработан в рамках практического задания курса Java.
+
+## Запуск через Docker
+
+Опубликованный Docker-образ доступен в GitHub Container Registry (GHCR).
+
+Скачать образ:
+
+```bash
+docker pull ghcr.io/dan12345123452/finance-manager:1.0
