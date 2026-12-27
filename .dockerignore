@@ -1,0 +1,9 @@
+
+.idea
+.git
+.github
+target
+data
+*.iml
+dependency-reduced-pom.xml
+README.md
